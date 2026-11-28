@@ -3,4 +3,4 @@ Join our active Eaglercraft server! Enjoy lag-free PvP, custom survival, friendl
 
 suggestion box is here 
 
-https://github.com/10070774-cyber/my-eaglercraft-website/blob/main/README.md
+https://docs.google.com/document/d/16lBxCh4hK8PFRq20UMLquDMmmXzZa0cFWptRKAd1Eys/edit?usp=sharing
